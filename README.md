@@ -1,195 +1,41 @@
-<p align="center"><img src="icons/icon-192.png" width="80" alt="Piano Quiz icon"></p>
+# Piano Quiz
 
-<h1 align="center">Piano Quiz</h1>
-<p align="center">Read a note. Find your beat. Make it second nature.</p>
-<p align="center"><a href="https://piano-quiz.pages.dev/"><strong>Open Piano Quiz →</strong></a></p>
+Practise reading sheet music on your phone, tablet, or computer. Name notes and chords, tap rhythms, or play short melodies on a MIDI keyboard.
 
-A little piano practice for your phone or tablet. Learn to recognise notes and
-chords on the staff, find a steady beat, and practise short melodies with your
-MIDI keyboard.
+**[Play the live demo →](https://piano-quiz.pages.dev/)**
 
-<p align="center"><img src="docs/images/studio-quiz.png" width="310" alt="Piano Quiz showing a staff and large note-answer buttons"></p>
+<p align="center">
+  <img src="docs/images/readme-practice.webp" width="220" alt="Practice screen with six exercises and octave choices">
+  <img src="docs/images/readme-notes.webp" width="220" alt="Note quiz with a staff and seven answer buttons">
+  <img src="docs/images/readme-rhythm.webp" width="220" alt="Rhythm exercise with beamed notes, a moving playhead, and a tap pad">
+</p>
 
-## Pick your practice
+## What you can practise
 
-| Activity | What you practise | Input |
+| Exercise | What you do | Input |
 | --- | --- | --- |
-| **Notes / Chords** | Recognise notes and chords | Tap answers or MIDI |
-| **Metronome** | A steady beat at your own tempo | Listen and follow along |
-| **Rhythm** | Read and tap rhythms in time | Touch pad, Spacebar, or any MIDI key |
-| **Sight-reading** | Read pitches and note lengths together | MIDI keyboard |
+| **Notes** | Name natural notes in your chosen clefs and octaves | Touch or MIDI |
+| **Chords** | Identify the root and chord type | Touch or MIDI |
+| **Notes + chords** | Read both in one quiz | Touch or MIDI |
+| **Rhythm** | Tap or hold selected note values in time | Touch or MIDI, Space for taps |
+| **Sight-reading** | Play short melodies in time and replay difficult bars | MIDI |
+| **Metronome** | Follow an accented beat at your own tempo | Listen |
 
-## Start in a minute
+Progress and practice settings stay in your browser. Review past sessions or export your data from **App settings**. MIDI features require Web MIDI support.
 
-1. [Open the app](https://piano-quiz.pages.dev/) and start the suggested session on **Today**.
-2. To choose your own session, open **Practice**. Select **Notes**, **Chords**, **Rhythm**, **Sight-reading**, or **Metronome**.
-3. Set the options beside the exercise and start. Open **Notes & octaves** to pick exact spellings and ranges, or **More options** for timing and calibration. Open **Progress** later to revisit results or practise a difficult bar.
+## Run locally offline
 
-With tap answers, choose the letter and accidental, then **Check answer**. For
-chords, choose the root and chord type too. With MIDI, play the exact displayed
-note. Chords are checked after you release the keys.
-
-A ✓ marks a correct answer. For a mistake, the target stays in place and you can
-try again immediately. **Hint** explains the note’s position. **Show answer**
-reveals the name and lets you choose when to move on. The score counts only
-independent first attempts. **Clear answer** resets a selection without submitting it.
-
-## Practise what you need
-
-| Choose | Make it yours |
-| --- | --- |
-| Notes, chords, or both | All 11 supported chord types |
-| Treble, bass, or mixed clefs | Separate progress for each clef |
-| Naturals, sharps, and flats | Only the written names you select |
-| Different octaves | Higher notes, lower notes, and ledger lines |
-| Short sessions | 10 or 20 questions, with pause and resume |
-| Your favourite look | Light, dark or device appearance, with four accents |
-
-Want higher C? In **Notes & octaves → Staff range**, select **C5–B5** under Treble.
-C5 sits in the third space. Keep C4–B4 selected if you want to practise both.
-
-Choosing C♯ does not add D♭ to the quiz. Tap answers check the written spelling;
-a MIDI keyboard checks the sounding pitch and octave.
-
-## Find your rhythm
-
-Choose **Metronome** in **Practice**. Set a tempo from
-40–200 BPM and choose 3/4 or 4/4. The first beat is accented, and the beat lights
-help you follow along. Pause, resume, or mute the clicks whenever you need.
-Tempo changes during playback take effect at the next bar.
-
-### Rhythm exercises
-
-Choose **Rhythm** to practise reading and tapping rhythms. Use the on-screen
-pad, press **Space**, or select **MIDI keyboard** and strike any key.
-
-In **Clap rhythm**, tap once at the start of each note. For a whole note, tap
-on beat one and count through beats two, three, and four. For four beamed
-sixteenths, tap four times in one beat. Stay silent during rests.
-
-1. Choose the note values and rests you want under **Rhythm patterns**.
-2. Follow the count-in and moving playhead. Select **Listen** to hear the bar
-   before playing it.
-3. Finish the bar even if you miss a tap. Read the feedback, then retry with a
-   fresh count-in or choose **Move on**.
-
-Your results show first-try bars, retries, missed notes, extra taps, and timing.
-Choose **Tap & hold** in the rhythm input style to also practise note releases.
-
-### Sight-reading
-
-Choose **Sight-reading** and use your MIDI keyboard to play short melodies.
-The exercise uses the notes, octaves, and clefs you chose in **Notes & octaves**.
-Your keyboard supplies the piano sound; the app supplies the beat.
-
-Play each note on the metronome beat and hold it for its full value. Choose
-**Practice** to retry a failed bar on the next downbeat. The countdown tells you
-what went wrong and when to start again. Choose **Flow** to keep playing through
-mistakes with the next bar visible. Review the pitch, timing, and hold scores
-afterward, then replay difficult bars at the original or a slower tempo.
-
-Use **Notes & octaves** in **Practice** or **Choose notes** above the score to change your melody
-notes. **Save practice** stays visible while you browse the choices.
-
-In Practice, one bar fills the score area and the next appears during its count-in.
-Flow shows the next bar early and plays without gaps. You can pause and retry the interrupted
-bar with a fresh count-in. Practice also offers a **Between bars** setting for a count-in or no gap.
-Recent results save on this device and appear in **Progress**.
-
-### Review a session
-
-Sight-reading shows how many bars you cleared without a retry, how many times
-you retried, and how long you practised. Earlier mistakes stay in the report
-after a successful replay. Rhythm shows timing, plus release accuracy when
-you practise with Tap & hold.
-
-Tap a bar or **Session details** to see the mistake breakdown and how often
-matched presses were early, near the beat, or late. The report suggests what
-to practise next. Open the session from **Progress** to review it again.
-
-Choose **Practise hardest bar** to replay the bar with the most retries
-(or the most mistakes in Rhythm). You can also choose any bar in the report.
-Play at the original tempo or start about 20% slower. The drill keeps the
-original notes and rests and leaves the full-session result saved. A successful
-replay adds a saved ✓ and the practised tempo to that bar. It also moves the
-hardest-bar recommendation on to the remaining bars.
-
-**Progress** keeps the latest 60 full Rhythm and Sight-reading sessions
-on this device. Each trend compares matching practice setups, including tempo,
-level, timing correction and the note range when relevant. Tap a point or
-session to reopen the report and practise a bar again.
-
-For MIDI timing, choose **Calibrate MIDI timing** in exercise setup or App
-settings. Listen to four clicks, then play one key on each of the next twelve
-clicks. You can apply the suggested correction or try again. It estimates the
-combined timing of your playing, keyboard and audio setup.
-
-<details>
-<summary><strong>Take a look at the new practice modes</strong></summary>
-
-<p align="center"><img src="docs/images/metronome-chromium.png" width="260" alt="Metronome with beat lights and tempo controls"> <img src="docs/images/studio-flow.png" width="260" alt="Sight-reading Flow report showing pitches, beats, and note lengths"></p>
-
-</details>
-
-## Connect your keyboard
-
-Choose **MIDI keyboard** and start practice, then allow MIDI access when asked.
-You can select an input in **App settings**. If unplugging and reconnecting stops
-working, tap **Recheck MIDI**.
-
-Notes answer immediately on key press. For chords, hold the displayed tones together, then release them. The app reads
-physical key releases, so the sustain pedal does not keep an answer open.
-Use your keyboard’s own sound, or enable **Piano after answering**.
-
-MIDI needs a browser with Web MIDI support, such as Chrome on Android or a
-compatible desktop browser. Safari on iPhone/iPad and Firefox on Android do not
-provide Web MIDI; the quiz, metronome, and touch rhythm practice still work there.
-[Check browser support](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/requestMIDIAccess#browser_compatibility).
-
-## Make it a small daily habit
-
-Finish one round for your daily goal. Missed notes come back for more practice,
-and the app spaces out reviews as you learn. There is no penalty for taking a day off.
-
-Your preferences and unfinished round save in this browser. No account,
-microphone, subscription, or tracking is needed. Progress stays on your device;
-it does not sync between browsers. Use **App settings → Your data** to export or import a copy. **Delete all data** clears progress, settings and the local backup after confirmation.
-
-### Install and practise offline
-
-Use **Install app** or **Add to Home Screen** in your browser. App settings will
-tell you when offline practice is ready. Reopen the app and choose **Update app**
-when an update is offered; your learning history stays saved.
-
-### Keep practising without interruptions
-
-The screen stays awake while a quiz, metronome or exercise is open. You can turn
-this off under **App settings → Keep screen awake**. Switching apps or returning
-Home releases the screen lock; returning to practice requests it again.
-
-On your tablet, tap the **four arrows next to App settings** to enter or leave
-fullscreen. The same control is under **App settings → Screen**. Installed apps
-also request fullscreen. Your browser and device control whether system bars
-can be hidden; unavailable or blocked features are explained in settings.
-
-## For developers
-
-Requires Node.js 24 or newer.
+With Node.js 24 or newer, download the repo once, then build and serve it locally.
 
 ```sh
-npm ci
-npm run build
-npm test
-npm run dev
+git clone https://github.com/Listwas/piano-quiz.git
+cd piano-quiz
+node tools/build.mjs
+node tools/serve.mjs
 ```
 
-Open **http://127.0.0.1:8421/**. Rebuild after source changes.
+Open [http://127.0.0.1:8421/](http://127.0.0.1:8421/) and keep the server running while you practise. The build and server use only Node’s built-in modules, so you can run them offline after cloning.
 
-[Development guide](docs/DEVELOPMENT.md) · [Tests and device limits](docs/VERIFICATION.md) · [Cloudflare deployment](DEPLOY.md)
+You can also install the demo from your browser. Wait for **Ready for offline practice** in **App settings** before going offline.
 
-## Credits
-
-Adapted from the notation and music theory in the original `random_piano` app.
-Piano recordings: **Salamander Grand Piano V3**, Alexander Holm, CC BY 3.0.
-[Sample credits](audio/CREDITS.txt). The treble-clef outline is public domain;
-its attribution is preserved in the source.
+[Piano sample credits](audio/CREDITS.txt) · [Development notes](docs/DEVELOPMENT.md)
